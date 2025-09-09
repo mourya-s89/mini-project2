@@ -9,7 +9,7 @@ You will set up the file structure and plan a full-stack app that includes:
 - A PostgreSQL database
 
 ## Folder Structure
-```
+
 fullstack-docker-app/
 ├── backend/
 │   ├── app.js
@@ -22,7 +22,7 @@ fullstack-docker-app/
 ├── docker-compose.yml      # Empty, for now
 ├── .env                    # Empty for future use
 └── README.md               # Documentation
-```
+
 
 ## Backend
 Node.js + Express + PostgreSQL
