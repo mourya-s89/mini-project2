@@ -30,13 +30,9 @@ Node.js + Express + PostgreSQL
 ## Frontend
 React
 
-## Setup Instructions
-1. Initialize a Git repository in this folder.
-2. Add all files and make your first commit.
-3. Link your local repository to GitHub and push.
-4. Share your GitHub repository link for submission.
 
----
+
+-----------------------------
 
 **Note:**
 - Make sure your GitHub repository is public or shared in a way that it can be viewed.
